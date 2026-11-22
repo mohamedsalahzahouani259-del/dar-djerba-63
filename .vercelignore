@@ -1,0 +1,4 @@
+backup-v1/
+images/*.jpg
+images/*.png
+.DS_Store

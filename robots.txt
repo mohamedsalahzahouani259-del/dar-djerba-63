@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dar-djerba-63.vercel.app/sitemap.xml
