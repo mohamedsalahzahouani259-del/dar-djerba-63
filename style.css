@@ -3313,3 +3313,16 @@ html, body {
     background-color: #153358;
   }
 }
+
+/* Suppression de l'animation d'apparition et de zoom sur les cartes/photos du menu */
+.menu-category-panel {
+  animation: none !important;
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+.menu-card-photo img,
+.menu-category-panel:hover .menu-card-photo img {
+  transition: none !important;
+  transform: none !important;
+}
